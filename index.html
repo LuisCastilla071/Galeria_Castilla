@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Galería Personal - Materialize</title>
+
+  <!-- CSS -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" rel="stylesheet">
+  <style>
+    .parallax-container { height: 400px; }
+    .gallery-img { width: 100%; height: auto; }
+    .section-title { margin-bottom: 40px; }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="white">
+    <div class="nav-wrapper container">
+      <a href="#" class="brand-logo black-text">Mi Galería</a>
+      <ul class="right hide-on-med-and-down">
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+
+      <ul id="nav-mobile" class="sidenav">
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <a href="#" data-target="nav-mobile" class="sidenav-trigger"><i class="material-icons black-text">menu</i></a>
+    </div>
+  </nav>
+
+  <!-- Hero Parallax -->
+  <div class="parallax-container">
+    <div class="section no-pad-bot">
+      <div class="container center">
+        <br><br>
+        <h1 class="header white-text">Bienvenido a Mi Galería</h1>
+        <h5 class="white-text light">Conoce un poco sobre mí y mis fotos favoritas</h5>
+        <br><br>
+      </div>
+    </div>
+    <div class="parallax"><img src="background1.jpg" alt="Fondo Galería"></div>
+  </div>
+
+  <!-- Icon Section / Información -->
+  <div id="sobre-mi" class="container section">
+    <h4 class="center section-title">Sobre mí</h4>
+    <div class="row">
+      <div class="col s12 m6">
+        <img src="1.jpg" alt="Foto personal" class="responsive-img circle">
+      </div>
+      <div class="col s12 m6">
+        <p>¡Hola! Soy Luis Javier Castilla, tengo 19 años y estudio ingeniería en sistemas. Me apasiona la tecnología, la programación y la fotografía.</p>
+        <p>En esta galería puedes ver algunas de mis fotos personales y conocer un poco más sobre mí.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Galería -->
+  <div id="galeria" class="container section">
+    <h4 class="center section-title">Galería de Fotos</h4>
+    <div class="row">
+      <!-- Fila 1 -->
+      <div class="col s12 m6 l4">
+        <div class="card">
+          <div class="card-image">
+            <img src="1.jpg" alt="Foto 1" class="materialboxed gallery-img">
+          </div>
+        </div>
+      </div>
+      <div class="col s12 m6 l4">
+        <div class="card">
+          <div class="card-image">
+            <img src="2.jpg" alt="Foto 2" class="materialboxed gallery-img">
+          </div>
+        </div>
+      </div>
+      <div class="col s12 m6 l4">
+        <div class="card">
+          <div class="card-image">
+            <img src="3.jpg" alt="Foto 3" class="materialboxed gallery-img">
+          </div>
+        </div>
+      </div>
+      <!-- Fila 2 -->
+      <div class="col s12 m6 l4">
+        <div class="card">
+          <div class="card-image">
+            <img src="4.jpg" alt="Foto 4" class="materialboxed gallery-img">
+          </div>
+        </div>
+      </div>
+      <div class="col s12 m6 l4">
+        <div class="card">
+          <div class="card-image">
+            <img src="5.jpg" alt="Foto 5" class="materialboxed gallery-img">
+          </div>
+        </div>
+      </div>
+      <div class="col s12 m6 l4">
+        <div class="card">
+          <div class="card-image">
+            <img src="6.jpg" alt="Foto 6" class="materialboxed gallery-img">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Parallax Secundario -->
+  <div class="parallax-container valign-wrapper">
+    <div class="section no-pad-bot">
+      <div class="container center">
+        <h5 class="white-text">Disfruta cada momento y captura recuerdos</h5>
+      </div>
+    </div>
+    <div class="parallax"><img src="background2.jpg" alt="Fondo secundario"></div>
+  </div>
+
+  <!-- Icon Section de ejemplo (puedes personalizar) -->
+  <div class="container">
+    <div class="section">
+      <div class="row">
+        <div class="col s12 m4">
+          <div class="icon-block">
+            <h2 class="center brown-text"><i class="material-icons">flash_on</i></h2>
+            <h5 class="center">Rápido</h5>
+            <p class="light">Me gusta aprender rápido y poner en práctica mis conocimientos en programación y diseño web.</p>
+          </div>
+        </div>
+        <div class="col s12 m4">
+          <div class="icon-block">
+            <h2 class="center brown-text"><i class="material-icons">group</i></h2>
+            <h5 class="center">Creativo</h5>
+            <p class="light">Disfruto crear proyectos visualmente atractivos y funcionales, combinando creatividad y tecnología.</p>
+          </div>
+        </div>
+        <div class="col s12 m4">
+          <div class="icon-block">
+            <h2 class="center brown-text"><i class="material-icons">settings</i></h2>
+            <h5 class="center">Organizado</h5>
+            <p class="light">Mantengo mis proyectos estructurados y bien documentados para facilitar su mantenimiento y crecimiento.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contacto -->
+  <div id="contacto" class="container section">
+    <h4 class="center section-title">Contacto</h4>
+    <div class="row">
+      <form class="col s12">
+        <div class="row">
+          <div class="input-field col s6">
+            <input id="nombre" type="text" class="validate">
+            <label for="nombre">Nombre</label>
+          </div>
+          <div class="input-field col s6">
+            <input id="email" type="email" class="validate">
+            <label for="email">Email</label>
+          </div>
+        </div>
+        <div class="row">
+          <div class="input-field col s12">
+            <textarea id="mensaje" class="materialize-textarea"></textarea>
+            <label for="mensaje">Mensaje</label>
+          </div>
+        </div>
+        <div class="center">
+          <button class="btn teal lighten-1 waves-effect waves-light" type="submit">Enviar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="page-footer teal">
+    <div class="container center">
+      © 2025 Luis Javier Castilla | Todos los derechos reservados
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      M.Parallax.init(document.querySelectorAll('.parallax'));
+      M.Sidenav.init(document.querySelectorAll('.sidenav'));
+      M.Materialbox.init(document.querySelectorAll('.materialboxed'));
+    });
+  </script>
+
+</body>
+</html>
